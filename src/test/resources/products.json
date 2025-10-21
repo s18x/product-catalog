@@ -1,0 +1,140 @@
+[
+  {
+    "sku": "SKU-1001",
+    "name": "Wireless Bluetooth Headphones",
+    "description": "High-quality over-ear headphones with active noise cancellation, 30-hour battery life, and built-in microphone.",
+    "price": 129.99
+  },
+  {
+    "sku": "SKU-1002",
+    "name": "Ergonomic Office Chair",
+    "description": "Mesh-backed office chair with lumbar support and adjustable height for all-day comfort.",
+    "price": 249.50
+  },
+  {
+    "sku": "SKU-1003",
+    "name": "USB-C Charging Cable (2m)",
+    "description": "Durable braided USB-C to USB-C cable compatible with fast charging and data transfer.",
+    "price": 14.95
+  },
+  {
+    "sku": "SKU-1004",
+    "name": "Mechanical Gaming Keyboard",
+    "description": "RGB backlit mechanical keyboard with blue switches and customizable lighting effects.",
+    "price": 89.99
+  },
+  {
+    "sku": "SKU-1005",
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with adjustable DPI settings and silent click buttons.",
+    "price": 29.95
+  },
+  {
+    "sku": "SKU-1006",
+    "name": "4K Ultra HD Monitor 27-inch",
+    "description": "Crystal-clear 4K display with HDR support and ultra-thin bezels for professional productivity.",
+    "price": 349.00
+  },
+  {
+    "sku": "SKU-1007",
+    "name": "Smart LED Desk Lamp",
+    "description": "Adjustable LED lamp with touch controls, color temperature settings, and USB charging port.",
+    "price": 49.99
+  },
+  {
+    "sku": "SKU-1008",
+    "name": "Noise-Cancelling Earbuds",
+    "description": "Compact in-ear wireless earbuds with ANC and transparent mode for ambient awareness.",
+    "price": 119.00
+  },
+  {
+    "sku": "SKU-1009",
+    "name": "Portable Power Bank 20,000mAh",
+    "description": "High-capacity fast-charging power bank with dual USB outputs and LED indicator.",
+    "price": 39.99
+  },
+  {
+    "sku": "SKU-1010",
+    "name": "Standing Desk Converter",
+    "description": "Adjustable height desk riser for turning any workstation into a standing desk setup.",
+    "price": 189.00
+  },
+  {
+    "sku": "SKU-1011",
+    "name": "Webcam Full HD 1080p",
+    "description": "High-definition webcam with built-in microphone and privacy cover for video conferencing.",
+    "price": 59.99
+  },
+  {
+    "sku": "SKU-1012",
+    "name": "Smartwatch Pro X",
+    "description": "Fitness and health tracking smartwatch with heart rate, SpO2, GPS, and message notifications.",
+    "price": 199.00
+  },
+  {
+    "sku": "SKU-1013",
+    "name": "Wireless Charging Pad",
+    "description": "Qi-certified fast wireless charging pad compatible with all modern smartphones.",
+    "price": 24.50
+  },
+  {
+    "sku": "SKU-1014",
+    "name": "Noise-Reducing Desk Mat",
+    "description": "Large PU leather desk mat that reduces noise and provides a smooth writing surface.",
+    "price": 19.95
+  },
+  {
+    "sku": "SKU-1015",
+    "name": "USB-C Docking Station",
+    "description": "Multi-port USB-C docking station with HDMI, USB 3.0, SD card reader, and Ethernet port.",
+    "price": 89.00
+  },
+  {
+    "sku": "SKU-1016",
+    "name": "Smart Home Plug Set (4-pack)",
+    "description": "Wi-Fi enabled smart plugs compatible with Alexa and Google Home for remote power control.",
+    "price": 49.99
+  },
+  {
+    "sku": "SKU-1017",
+    "name": "Wireless Presentation Clicker",
+    "description": "Laser pointer and slide controller with USB receiver for seamless presentations.",
+    "price": 29.00
+  },
+  {
+    "sku": "SKU-1018",
+    "name": "Compact Bluetooth Speaker",
+    "description": "Portable waterproof speaker with deep bass and 12-hour battery life.",
+    "price": 59.00
+  },
+  {
+    "sku": "SKU-1019",
+    "name": "External SSD 1TB",
+    "description": "High-speed portable solid-state drive with USB-C connection and durable aluminum casing.",
+    "price": 139.00
+  },
+  {
+    "sku": "SKU-1020",
+    "name": "Wireless Charging Mouse Pad",
+    "description": "Leather mouse pad with built-in 10W wireless charger for Qi-compatible devices.",
+    "price": 34.99
+  },
+  {
+    "sku": "SKU-1021",
+    "name": "Smart Temperature Mug",
+    "description": "Self-heating mug with temperature control and rechargeable battery base.",
+    "price": 99.00
+  },
+  {
+    "sku": "SKU-1022",
+    "name": "HDMI to USB-C Adapter",
+    "description": "4K-capable HDMI adapter for connecting laptops or tablets to external monitors.",
+    "price": 22.50
+  },
+  {
+    "sku": "SKU-1023",
+    "name": "Laptop Stand Adjustable",
+    "description": "Aluminum laptop stand with adjustable height and angle for ergonomic workspace setup.",
+    "price": 44.99
+  }
+]

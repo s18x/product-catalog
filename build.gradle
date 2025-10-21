@@ -1,0 +1,53 @@
+plugins {
+    id 'org.springframework.boot' version '3.2.0'
+    id 'io.spring.dependency-management' version '1.1.4'
+    id 'java'
+}
+
+group = 'com.catalog'
+version = '0.1.0'
+description = 'Product Catalog'
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.spring.io/milestone' }
+}
+
+dependencies {
+    // --- Core ---
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-aop'
+    implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+    implementation 'org.springframework.session:spring-session-data-redis'
+
+    // --- Redis OM Spring (RedisJSON + RediSearch support) ---
+    implementation 'com.redis.om:redis-om-spring:0.9.3'
+
+    // --- Lettuce Redis client ---
+    implementation 'redis.clients:jedis:5.1.2'
+
+    // --- Validation ---
+    implementation 'jakarta.validation:jakarta.validation-api:3.0.2'
+
+    // --- JSON (ObjectMapper) ---
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.17.1'
+
+    compileOnly 'org.projectlombok:lombok'       // for compile-time only
+    annotationProcessor 'org.projectlombok:lombok' // for annotation processing
+
+    // --- Testing ---
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testCompileOnly 'org.projectlombok:lombok'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
+
+bootJar {
+    archiveFileName = 'product-catalog-0.1.0.jar'
+}

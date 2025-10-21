@@ -1,0 +1,17 @@
+server:
+  port: 8080
+  servlet:
+    session:
+      timeout: 5m  # 5 minutes session TTL
+
+spring:
+  data:
+    redis:
+      client-type: jedis
+      host: redis
+      port: 6379
+      timeout: 5s  # connection timeout
+  session:
+    redis:
+      flush-mode: ON_SAVE  # valid values: ON_SAVE or IMMEDIATE
+      namespace: spring:session  # optional, sets key prefix in Redis
